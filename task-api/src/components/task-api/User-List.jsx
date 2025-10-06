@@ -1,10 +1,9 @@
 import React, { useContext } from "react";
-import { UserContext } from "./UserContext"; 
+import { UserContext } from "./UserContext";
 
 function UserList() {
   const { users } = useContext(UserContext);
 
-  
   return (
     <div>
       <h2>User List</h2>
@@ -14,11 +13,11 @@ function UserList() {
         ))}
       </ul>
     </div>
-  ); 
+  );
 }
 
 export default UserList;
- 
+
 
 
 
