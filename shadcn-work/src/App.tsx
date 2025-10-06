@@ -1,10 +1,10 @@
-// App.tsx
+
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import HeroPage from "./components/Homepage/hero";
 import Services from "./components/Homepage/services";
 import ContactUs from "./components/Homepage/contact-us";
 import LearnMore from "./components/Homepage/learn-more";
-import Signup from "./components/Homepage/signup"; // signup/create account page
+import Signup from "./components/Homepage/signup"; 
 
 function App() {
   return (
