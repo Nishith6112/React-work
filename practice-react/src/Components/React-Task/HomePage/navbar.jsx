@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 function Navbar() {
     return (
-// navbar -section
+        // navbar -section
         <div className="fixed top-0 left-0 z-50 w-full opacity-90">
             <div className="flex bg-amber-50 items-center justify-between px-4 py-6">
 
